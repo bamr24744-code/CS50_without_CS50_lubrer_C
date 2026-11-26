@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="initial-scale=1, width=device-width">
+        <title>Store</title>
+    </head>
+    <body>
+        <!-- شريط التنقل الموحد -->
+        <nav>
+            <a href="/">Books</a>
+            <a href="/cart">Cart</a>
+        </nav>
+
+        <!-- هنا يتم حقن محتوى الصفحات التي ترث من هذا القالب -->
+        <main>
+            {% block body %}{% endblock %}
+        </main>
+    </body>
+</html>

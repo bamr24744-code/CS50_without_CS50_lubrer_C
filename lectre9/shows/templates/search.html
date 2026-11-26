@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <h1>Search Results</h1>
+
+    <!-- التحقق مما إذا كانت هناك نتائج للبحث -->
+    {% if shows %}
+        <ul>
+            {% for show in shows %}
+                <li>{{ show["title"] }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <!-- رسالة تظهر في حال لم يتم العثور على أي تطابق -->
+        <p>No shows found matching your query.</p>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <h1>Cart</h1>
+
+    <!-- التحقق مما إذا كانت السلة فارغة -->
+    {% if not books %}
+        <p>Your cart is empty.</p>
+    {% else %}
+        <ul>
+            {% for book in books %}
+                <li>{{ book["title"] }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+{% endblock %}
